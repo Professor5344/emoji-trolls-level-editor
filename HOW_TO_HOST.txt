@@ -1,0 +1,12 @@
+Emoji vs Trolls - Level Editor (web) - built 2026-12-15
+
+Upload the WHOLE folder (index.html, Build, TemplateData) to any static web host.
+No server settings are needed: the files are gzip with a built-in fallback.
+
+Easy private options:
+- itch.io: New project > Kind "HTML" > upload the zip > tick "This file will be played in the browser",
+  viewport 1280 x 720 (any size works: the editor fills the frame), then Visibility "Restricted" (password) or "Draft". Send the designer the link + password.
+- Netlify Drop (app.netlify.com/drop): drag this folder in, get a link.
+
+It will NOT run by double-clicking index.html (browsers block that); it must be opened from a web address.
+Desktop Chrome / Edge / Firefox. Levels are saved in the browser; use "Export level file" to send them back.
